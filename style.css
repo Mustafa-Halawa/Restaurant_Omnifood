@@ -1,0 +1,23 @@
+/* :root {
+  --maincolor: #00b7ff;
+} */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  line-height: 1;
+  font-size: 400;
+  color: #555;
+}
+header {
+  display: flex;
+}
+header .logo {
+  width: 170px;
+  height: 60px;
+  background-color: var(--maincolor);
+}
